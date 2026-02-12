@@ -1,8 +1,8 @@
 [package]
-name = "bowling-game-backend"
+name = "bowling-game"
 version = "0.1.0"
 edition = "2021"
-default-run = "bowling-game-backend"
+default-run = "bowling-game"
 
 [dependencies]
 # Web framework

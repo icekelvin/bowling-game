@@ -1,5 +1,5 @@
 # Rust / Backend
-/target/
+/backend/target/
 **/*.rs.bk
 Cargo.lock
 backend/.env

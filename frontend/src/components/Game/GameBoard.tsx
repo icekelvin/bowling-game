@@ -3,7 +3,7 @@ import { useGame } from '@/contexts/GameContext'
 import { useGameState } from '@/hooks/useGameState'
 import { PinDisplay } from './PinDisplay'
 import { ScoreSheet } from './ScoreSheet'
-import { RollControls } from './RollControls'
+import { SimulationView } from './SimulationView'
 
 export function GameBoard() {
   const { game, loading, error, startNewGame, recordRoll, clearError } = useGame()
@@ -77,11 +77,11 @@ export function GameBoard() {
 
               <div>
                 <h2 className="text-xl font-semibold mb-4 text-center">Roll Controls</h2>
-                <RollControls
-                  onRoll={handleRoll}
-                  maxPins={maxPins}
+                <SimulationView
+                  pinsStanding={pinsStanding}
                   canRoll={canRoll}
                   loading={loading}
+                  onRoll={handleRoll}
                 />
               </div>
             </div>

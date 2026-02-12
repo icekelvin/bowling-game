@@ -113,6 +113,6 @@ pub async fn delete_game(
 pub async fn health() -> impl Responder {
     HttpResponse::Ok().json(serde_json::json!({
         "status": "ok",
-        "service": "bowling-game-backend"
+        "service": "bowling-game"
     }))
 }
